@@ -1,6 +1,6 @@
 # Mohamed & Abdelrahman Pharmacies (صيدليات محمد وعبدالرحمن)
 
-> 8 pharmacies in Damanhour and Abu Hommos, Beheira, Egypt. Mobile +201120998170.
+> 8 pharmacies in Damanhour and Abu Hommos, Beheira, Egypt. All open 24 hours; all staff are pharmacists. Mobile +201120998170.
 
 - [Mohamed Sabry branch (فرع محمد صبري)](https://ma-pharmacies.github.io/branches/sabry.html): Tarek Ibn Zeyad St, Tamous, Damanhour. Open 24h.
 - [Abdelrahman Zayed branch (فرع عبدالرحمن زايد)](https://ma-pharmacies.github.io/branches/zayed.html): Al Nadi Al Igtemai, Qortasa, Damanhour. Open 24h.
@@ -8,5 +8,5 @@
 - [Noha Hamdan branch (فرع نهى حمدان)](https://ma-pharmacies.github.io/branches/noha-hamdan.html): El Rawda St, opposite El Fakharany Casino, Shubra, Damanhour. Open 24h.
 - [Al Amir Mina branch (فرع الأمير مينا)](https://ma-pharmacies.github.io/branches/amir-mina.html): El Rahbaya St, next to Concord Hospital, Damanhour. Open 24h.
 - [Sawaby branch (فرع صوابي)](https://ma-pharmacies.github.io/branches/sawaby.html): Facing Abu Hommos main bus station, Abu Hommos. Open 24h.
-- [Moawad branch (فرع معوض)](https://ma-pharmacies.github.io/branches/moawad.html): Shop 54, El Ershad El Zeraey St, Abu Hommos.
-- [Ghazy branch (فرع غازي)](https://ma-pharmacies.github.io/branches/ghazy.html): El Souq St, Abu Hommos.
+- [Moawad branch (فرع معوض)](https://ma-pharmacies.github.io/branches/moawad.html): Shop 54, El Ershad El Zeraey St, Abu Hommos. Open 24h.
+- [Ghazy branch (فرع غازي)](https://ma-pharmacies.github.io/branches/ghazy.html): El Souq St, Abu Hommos. Open 24h.
